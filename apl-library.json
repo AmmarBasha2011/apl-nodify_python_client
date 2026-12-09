@@ -1,20 +1,20 @@
 {
-  "name": "nodify_python_client",
-  "package": "nodify-python-client",
-  "version": "1.0.0",
-  "title": "مكتبة nodify_python_client — مكتبة nodify_client للغة APL للغة APL",
-  "description": "مكتبة nodify_client للغة APL. كلمات عربية للغة APL تلف حزمة nodify_client.",
-  "entry": "nodify_python_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nodify-python-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nodify_python_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nodify_python_client"
+ "name": "nodify_python_client",
+ "package": "nodify-python-client",
+ "version": "1.0.0",
+ "title": "مكتبة nodify_python_client للغة APL",
+ "description": "مكتبة nodify_client للغة APL. كلمات عربية للغة APL تلف حزمة nodify_client.",
+ "entry": "nodify_python_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nodify-python-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nodify_python_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nodify_python_client"
 }
